@@ -1,0 +1,9 @@
+node_modules/
+test/ui/datos.js
+test/ui/vista.html
+dist/
+out/
+.DS_Store
+Thumbs.db
+*.log
+.env*

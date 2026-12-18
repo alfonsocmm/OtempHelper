@@ -1,0 +1,30 @@
+h1. Matriz General de Entregas SAE
+
+h2. Índice de Semanas (Navegación Rápida)
+
+* [[#Semana-14-12-2026-18-12-2026|Semana del 14-12-2026 al 18-12-2026]]
+* [[#Semana-07-12-2026-11-12-2026|Semana del 07-12-2026 al 11-12-2026]]
+* [[#Semana-30-11-2026-04-12-2026|Semana del 30-11-2026 al 04-12-2026 (Semana Actual)]]
+
+h2. Registro Semanal de Entregas
+
+h3(#Semana-14-12-2026-18-12-2026). Semana del 14-12-2026 al 18-12-2026
+
+table{width:100%}.
+|_. Componente |_. Versión |_. Fecha Entrega |_. Responsable SWFA |_. Comentarios |_. Tique GPSAE |_. Fecha INT |_. Fecha PRE |_. Fecha PRO |
+| PortalSAE | v1.13.0 | 14-12-2026 (Plan) | Responsable A | Actualización Drupal 11| -- | 16-12-2026 (Plan) |  Pendiente | Pendiente |
+
+h3(#Semana-07-12-2026-11-12-2026). Semana del 07-12-2026 al 11-12-2026
+
+table{width:100%}.
+|_. Componente |_. Versión |_. Fecha Entrega |_. Responsable SWFA |_. Comentarios |_. Tique GPSAE |_. Fecha INT |_. Fecha PRE |_. Fecha PRO |
+| STO | v22.3.0 | 10-12-2026 (Plan) | Responsable B | Entrega STO v22.3.0| #1111395 | 11-12-2026 (Plan) | 15-12-2026 (Plan) | 17-12-2026 (Plan) |
+
+h3(#Semana-30-11-2026-04-12-2026). Semana del 30-11-2026 al 04-12-2026
+
+table{width:100%}.
+|_. Componente |_. Versión |_. Fecha Entrega |_. Responsable SWFA |_. Comentarios |_. Tique GPSAE |_. Fecha INT |_. Fecha PRE |_. Fecha PRO |
+| PortalSAE | v1.12.0 | 30-11-2026 | Responsable A | Actualización librería WebComponent| #1115667 | - |  - | Pendiente |
+| Ms Firma | v1.3.0 | 01-12-2026 |  Responsable A | Entrega  v1.3.0| #1115467 | 01-12-2026 | 04-12-2026 | 12-01-2027 (Plan) |
+| SILA | v9.25.2 | 02-12-2026 (Plan) | Responsable A | Entrega SILA-SILA-BD v14.164.2| #1116085| - | 02-12-2026 | 03-12-2026 |
+| Alta Empresas | v1.6.0 | 27-11-2026 | Responsable B | Integración librería | #1115672 | 02-12-2026 | 03-12-2026 (Plan) | - |
