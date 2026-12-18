@@ -43,7 +43,7 @@ Al arrancar, la app consulta la última release de GitHub del repositorio indica
 
 Para publicar una versión:
 
-1. Subir `version` en `package.json` y ejecutar `npm run dist:win`: genera `dist/OTEMP-Helper-X.Y.Z-win-x64-setup.exe`, un instalador de Windows por usuario (no pide permisos de administrador; crea accesos directos en el escritorio y en el menú Inicio, y al reinstalar conserva la configuración).
+1. Subir `version` en `package.json` según el versionado semántico (ver [CHANGELOG.md](CHANGELOG.md)), anotar los cambios en `CHANGELOG.md` y ejecutar `npm run dist:win`: genera `dist/OTEMP-Helper-X.Y.Z-win-x64-setup.exe`, un instalador de Windows por usuario (no pide permisos de administrador; crea accesos directos en el escritorio y en el menú Inicio, y al reinstalar conserva la configuración).
 2. Firmar el instalador.
 3. Crear la release `vX.Y.Z` en GitHub (no borrador ni pre-release) y adjuntar el instalador. El nombre del adjunto indica la plataforma y la arquitectura (`…-win-x64…`, `…-mac-arm64…`, `…-linux-x64…`); un único adjunto sin plataforma vale para todas, y sin adjuntos se abre la página de la release.
 

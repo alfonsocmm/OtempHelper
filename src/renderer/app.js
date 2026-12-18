@@ -963,6 +963,11 @@ async function confirmarAccion(btn) {
 // ---------------------------------------------------------------- arranque
 async function iniciar() {
   S.cfg = await otemp.config();
+  if (S.cfg.version) {
+    $('#app-version').textContent = `v${S.cfg.version}`;
+    $('#app-version').title = `Versión ${S.cfg.version}`;
+    document.title = `OTEMP Helper ${S.cfg.version}`;
+  }
   $('#btn-config').addEventListener('click', () => mostrar(S.vista === 'config' ? 'bandeja' : 'config'));
   // La barra fija (buscador + pestañas) queda justo debajo de la cabecera, mida lo que mida
   const ajustarCabecera = () => document.documentElement.style.setProperty('--hdr', $('header.app').offsetHeight + 'px');

@@ -1,7 +1,7 @@
 {
   "name": "otemp-helper",
   "productName": "OTEMP Helper",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Bandeja de trabajo de la Oficina de Proyectos (OTEMP) sobre GpSAE, matrices de entregas y despliegues",
   "main": "src/main/main.js",
   "private": true,

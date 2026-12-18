@@ -162,6 +162,7 @@ function registrarIpc() {
         saeclic: Object.fromEntries(cfg.saeclic.cuentas.map((c) => [c.alias, store.hasSecret(`saeclic.${c.alias}`)])),
       },
       cifrado: store.encryptionStatus(),
+      version: app.getVersion(),
       usuario: yo ? { id: yo.id, nombre: `${yo.firstname} ${yo.lastname}`.trim(), login: yo.login } : null,
     };
   });
@@ -347,7 +348,7 @@ function crearVentana() {
     height: 900,
     minWidth: 900,
     minHeight: 600,
-    title: 'OTEMP Helper',
+    title: `OTEMP Helper ${app.getVersion()}`,
     backgroundColor: '#f6f8f6',
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, nodeIntegration: false, sandbox: true },
   });
